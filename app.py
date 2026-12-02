@@ -47,9 +47,12 @@ HTML_MAIN = """
 <body>
     <div class="container">
         <div class="admin-link"><a href="/admin">👤 Панель администратора</a></div>
-        <h1>МПП Бот</h1>
-        <p style="text-align: center; color: #a0aec0;">Молодое Продвижение Программистов</p>
-
+        
+<div style="text-align: center; margin-bottom: 20px;">
+            <img src="/logo.png" alt="МПП Логотип" style="max-width: 100%; width: 400px; border-radius: 15px; box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);">
+        </div>
+        <h1>МПП</h1>
+        <p style="text-align: center; color: #a0aec0; font-size: 18px;">Молодое Продвижение Программистов<br><b>Будущее за нами</b></p>
         <h2>Наши услуги</h2>
         <div class="grid">
             <div class="card" onclick="selectTariff('Сайт для компаний')"><h3>Сайт для компаний🖥️</h3></div>
